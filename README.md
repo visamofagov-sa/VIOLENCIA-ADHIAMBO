@@ -1,1 +1,1 @@
-<img width="1080" height="1350" alt="Visa is Active - 2026-04-21T223928 764" src="https://github.com/user-attachments/assets/d37572cf-b8c0-4f33-8ad5-c8f7a90936e6" />
+<img width="488" height="607" alt="Screenshot 2026-04-21 at 23 17 56" src="https://github.com/user-attachments/assets/c8eda03a-df10-4ac7-9bbc-e065471cb1f1" />
